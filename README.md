@@ -6,7 +6,7 @@
 
 ## Скриншоты
 
-![Диалог на RG DS](screenshots/dialog.png)
+![Верхний и нижний экраны RG DS](screenshots/dual-screen.png)
 
 ## Установка через PortMaster
 
