@@ -1,0 +1,12 @@
+**/log.txt
+**/SAVEGAME/
+**/savegame/
+**/master.dat
+**/MASTER.DAT
+**/critter.dat
+**/CRITTER.DAT
+**/DATA/
+**/data/
+**/*.db
+**/*.sav
+**/*.cfg
