@@ -8,6 +8,8 @@
 
 ![Верхний и нижний экраны RG DS](screenshots/dual-screen.png)
 
+![Fallout на консоли RG DS](screenshots/rgds-photo.jpg)
+
 ## Установка через PortMaster
 
 1. Установите PortMaster на консоль и скачайте этот репозиторий через Code → Download ZIP.
